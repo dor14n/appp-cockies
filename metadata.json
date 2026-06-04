@@ -1,0 +1,6 @@
+{
+  "name": "Receta de Galletas Crumbl",
+  "description": "Una aplicación web premium interactiva para preparar galletas estilo New York Crumbl por suscripción.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
