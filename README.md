@@ -1,20 +1,54 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# appp-cockies 🍪
 
-# Run and deploy your AI Studio app
+A web application built with TypeScript and Vite.
 
-This contains everything you need to run your app locally.
+## 🚀 Getting Started
 
-View your app in AI Studio: https://ai.studio/apps/afc640b9-f8c1-45a6-ada4-0670a1a8b8a1
+### Prerequisites
+- Node.js (v18 or higher)
+- npm
 
-## Run Locally
+### Installation
 
-**Prerequisites:**  Node.js
+1. Clone the repository:
+   `ash
+   git clone https://github.com/dor14n/appp-cockies.git
+   cd appp-cockies
+   `
 
+2. Install dependencies:
+   `ash
+   npm install
+   `
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+3. Set up environment variables:
+   `ash
+   cp .env.example .env.local
+   # Edit .env.local and add your GEMINI_API_KEY
+   `
+
+4. Run the app locally:
+   `ash
+   npm run dev
+   `
+
+## 🛠️ Tech Stack
+
+- **TypeScript** – Type-safe JavaScript
+- **Vite** – Fast build tool and dev server
+- **HTML5** – Markup
+
+## 📁 Project Structure
+
+`
+appp-cockies/
+├── src/           # Source files
+├── assets/        # Static assets
+├── index.html     # Entry point
+├── vite.config.ts # Vite configuration
+└── package.json   # Dependencies
+`
+
+## 📄 License
+
+This project is licensed under the MIT License – see the [LICENSE](LICENSE) file for details.
